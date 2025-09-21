@@ -1,0 +1,155 @@
+[
+  {
+    "prediction_id": "3d267927-9083-4882-a0c8-4d3c0678ced9",
+    "filename": "dummy_image.png",
+    "predicted_class": "NV",
+    "confidence": 24.751638209541564,
+    "processing_time": 0.191283,
+    "timestamp": "2025-09-19T06:57:40.199220",
+    "is_dummy": true
+  },
+  {
+    "prediction_id": "dc940958-46bc-4783-99c1-b28cf4353830",
+    "filename": "dummy_image.png",
+    "predicted_class": "MEL",
+    "confidence": 27.25971002713884,
+    "processing_time": 0.005,
+    "timestamp": "2025-09-19T06:58:33.109934",
+    "is_dummy": true
+  },
+  {
+    "prediction_id": "f68957b7-ce7e-4d55-8ee4-bf5b59279012",
+    "filename": "upload.png",
+    "predicted_class": "BCC",
+    "confidence": 82.89836049079895,
+    "processing_time": 2.990773,
+    "timestamp": "2025-09-21T23:22:40.041652",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "da74fe07-ef8d-471b-bde6-a18acb4276e4",
+    "filename": "upload.png",
+    "predicted_class": "BCC",
+    "confidence": 82.89836049079895,
+    "processing_time": 0.932489,
+    "timestamp": "2025-09-21T23:22:51.169117",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "0484f91b-a0e8-4274-9ad5-9c84fc4654b2",
+    "filename": "upload.png",
+    "predicted_class": "AKIEC",
+    "confidence": 63.20608854293823,
+    "processing_time": 1.18825,
+    "timestamp": "2025-09-21T23:23:00.339386",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "8298d25a-0414-4556-8c17-2b762c656d9c",
+    "filename": "upload.png",
+    "predicted_class": "AKIEC",
+    "confidence": 63.20608854293823,
+    "processing_time": 0.654728,
+    "timestamp": "2025-09-21T23:23:01.772106",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "051cf6b2-63db-4b68-abde-0397ba4b6fb5",
+    "filename": "upload.png",
+    "predicted_class": "AKIEC",
+    "confidence": 63.20608854293823,
+    "processing_time": 0.614789,
+    "timestamp": "2025-09-21T23:24:27.783782",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "bf350f48-4c00-476d-88ac-f630d58fa745",
+    "filename": "upload.png",
+    "predicted_class": "AKIEC",
+    "confidence": 63.20608854293823,
+    "processing_time": 0.548473,
+    "timestamp": "2025-09-21T23:24:34.014630",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "b58e21bc-839b-47b1-b87e-b597ff03e6a1",
+    "filename": "upload.png",
+    "predicted_class": "BKL",
+    "confidence": 88.82870674133301,
+    "processing_time": 0.366983,
+    "timestamp": "2025-09-21T23:24:50.423115",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "d2ec7717-42e5-4d4d-a1a6-defcbcaced25",
+    "filename": "upload.png",
+    "predicted_class": "BKL",
+    "confidence": 79.91774678230286,
+    "processing_time": 0.355663,
+    "timestamp": "2025-09-21T23:25:31.316757",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "199f4d3c-aee9-4c05-a668-d23310809107",
+    "filename": "upload.png",
+    "predicted_class": "BKL",
+    "confidence": 79.91774678230286,
+    "processing_time": 0.353526,
+    "timestamp": "2025-09-21T23:25:33.310104",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "150c22f9-0d76-4e3e-8e54-a3045c1c0135",
+    "filename": "upload.png",
+    "predicted_class": "BKL",
+    "confidence": 99.96945858001709,
+    "processing_time": 0.423379,
+    "timestamp": "2025-09-21T23:25:42.803531",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "753e7075-876f-4572-bd1f-ebf9af7ce319",
+    "filename": "upload.png",
+    "predicted_class": "BKL",
+    "confidence": 99.98657703399658,
+    "processing_time": 0.559154,
+    "timestamp": "2025-09-21T23:31:59.780267",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "57d87a22-e71d-4eba-a10b-b8a02e671097",
+    "filename": "upload.png",
+    "predicted_class": "BKL",
+    "confidence": 99.9893069267273,
+    "processing_time": 1.24988,
+    "timestamp": "2025-09-21T23:42:05.416184",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "0de9c80b-4387-4391-8dc6-1fcffc628114",
+    "filename": "upload.png",
+    "predicted_class": "BKL",
+    "confidence": 88.82870674133301,
+    "processing_time": 0.466053,
+    "timestamp": "2025-09-21T23:45:39.440610",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "99e3ea4e-9957-4b1b-b853-5c708b38d0ed",
+    "filename": "upload.png",
+    "predicted_class": "NV",
+    "confidence": 86.22763156890869,
+    "processing_time": 0.318957,
+    "timestamp": "2025-09-21T23:45:58.822491",
+    "is_dummy": false
+  },
+  {
+    "prediction_id": "01cc4d13-5293-4a4b-be2c-9f56e93fa5cb",
+    "filename": "upload.png",
+    "predicted_class": "NV",
+    "confidence": 56.86948299407959,
+    "processing_time": 1.317726,
+    "timestamp": "2025-09-22T00:43:42.150688",
+    "is_dummy": false
+  }
+]
